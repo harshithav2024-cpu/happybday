@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Surprise 💖</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div id="confettiOverlay"></div>
+
+<!-- PAGE 1 -->
+
+<section id="page1" class="page active">
+
+    <h1>Happy Birthday 💖</h1>
+
+    <p>Blow the candle in...</p>
+
+    <div id="countdown">3</div>
+
+    <img
+    id="cake"
+    src="Images/cakewithcandle.jpg"
+    src = "Images/cakew/cake withoutcandle.jpg"
+    src = "Images/piece.jpg"
+    alt="Cake"
+    >
+
+
+</section>
+
+<!-- PAGE 2 -->
+
+<section id="page2" class="page">
+
+    <div class="curtain-wrap">
+
+        <div id="leftCurtain" class="curtain left"></div>
+
+        <div id="rightCurtain" class="curtain right"></div>
+
+        <div class="stage-text">
+
+            <h1>
+                A Special Show For A Special Person ✨
+            </h1>
+
+            <button onclick="openCurtains()">
+                Open Curtain 🎭
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PAGE 3 -->
+
+<section id="page3" class="page cancer">
+
+    <h1>
+        Self care for cancerian! ♋✨
+    </h1>
+
+    <div class="card">🌙 Take a cozy nap</div>
+    <div class="card">📚 Read a comfort book</div>
+    <div class="card">🍫 Eat chocolate cake</div>
+    <div class="card">🎵 Listen to comfort songs</div>
+    <div class="card">💌 Spend time with loved ones</div>
+
+    <button onclick="showPage('page4')">
+        Next ➜
+    </button>
+
+</section>
+
+<!-- PAGE 4 -->
+
+<section id="page4" class="page">
+
+    <h1>
+        Dress Up Your Teddy 🧸
+    </h1>
+
+    <img
+    id="teddy"
+    class="teddy"
+    src="Images/teadybear.jpeg"
+    src ='Images/teddybearbow.jpeg'
+    src = 'Images/teddybeardress.jpeg'
+    src = 'Images/teddybearcrown.jpeg'
+>
+     <br><br>
+
+    <button onclick="dressTeddy('Images/teddybearbow.jpeg')">
+        🎀 Bow
+    </button>
+
+    <button onclick="dressTeddy('Images/teddybeardress.jpeg')">
+        👗 Dress
+    </button>
+
+    <button onclick="dressTeddy('Images/teddybearcrown.jpeg')">
+        👑 Crown
+    </button>
+
+    <br><br>
+
+    <button onclick="showFinal()">
+        Done ✨
+    </button>
+
+</section>
+
+<!-- PAGE 5 -->
+
+<section id="page5" class="page">
+
+    <h1>💖 One Last Thing... 💖</h1>
+
+    <div class="final-row">
+
+        <img
+        src="Images/cakewithcandle.jpg"
+        class="final-img">
+
+        <img
+        id="finalTeddy"
+        src="images/teddy.png"
+        class="final-img">
+
+    </div>
+
+    <div class="letter">
+
+        <h2>Dear Smitha,</h2>
+
+        <p>
+            
+         Dear smitha, you're one of the most gorgeous, amazing, and the smartest girl ive ever met. You have an authentic  and a calm vibe to you which makes you...you...(lol that sounded kinda cringe mb) but either way, i hope you have a peaceful life and stay strong no matter what comes your way. And all the best for this year!!! Manifesting for you to do well in 12th boards and whatever competitive exam your attempting this year!! Dont take too much stress and enjoy going with the flow! Eat your fav food and enjoy with your friends! TODAY'S YOUR DAY BBGGGGG🤭
+
+[P.S. thank you for suggesting really good books ;) ]
+
+
+        <p>
+            Happy Birthday!
+        </p>
+
+    </div>
+
+</section>
+
+<audio id="bgmusic">
+    <source src="audio/false god.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
